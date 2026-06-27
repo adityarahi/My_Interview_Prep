@@ -1,0 +1,4 @@
+[WARNING]:Testing to see if warning message works: 131582406948544
+[INFO]:Testing to see if info message works: 131582406948544
+[ERROR]:Testing to see if error message works: 131582398555840
+[DEBUG]:Testing to see if debug message works: 131582398555840
